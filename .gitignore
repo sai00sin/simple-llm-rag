@@ -1,0 +1,23 @@
+# Python/venv
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# キャッシュ/生成物
+ckpts/
+logs/
+*.log
+
+# OS
+.DS_Store
+
+# もし学習済み重みを入れたいなら ckpts は LFS へ（下記参照）
+*:[Zz]one.Identifier
