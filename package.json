@@ -1,0 +1,16 @@
+{
+  "name": "simple-llm-rag",
+  "version": "1.0.0",
+  "description": "GPT風の**超小型ミニ言語モデル**(PyTorch)で学習・推論し、**RAG(TF‑IDF)**でFAQ文書から関連コンテンツを取って回答を生成する最小構成です。   学習データは `data/faq_pairs.txt`、検索用FAQは `data/faq_docs/*.md` に置きます。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@marp-team/marp-cli": "^4.2.3",
+    "markdown-it-mermaid": "^0.2.5"
+  }
+}

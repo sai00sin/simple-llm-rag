@@ -21,3 +21,7 @@ logs/
 
 # もし学習済み重みを入れたいなら ckpts は LFS へ（下記参照）
 *:[Zz]one.Identifier
+
+# スライド台本
+simple-llm-rag/slides/demo_script.md
+simple-llm-rag/slides/pycon_scenario.md
